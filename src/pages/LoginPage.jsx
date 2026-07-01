@@ -49,7 +49,7 @@ export default function LoginPage() {
             <Building2 className="text-white" size={28} />
           </div>
           <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100">tareauni</h1>
-          <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">Sistema de universidad</p>
+          <p className="text-gray-500 dark:text-gray-400 text-sm mt-1">Sistema de universidad.</p>
         </div>
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-4" noValidate>
